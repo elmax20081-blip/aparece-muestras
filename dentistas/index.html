@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sitio de muestra para dentistas</title>
+<meta name="claude:search" content="Página web de muestra para un consultorio dental en Ciudad Obregón: portada con ilustración de una sonrisa, servicios con precios desde, horario, ubicación, preguntas frecuentes y un formulario que arma un mensaje de WhatsApp para pedir cita. Diseño limpio en verde azulado con acento amarillo. Plantilla de sitio web para clínica dental o consultorio odontológico.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0b1f1f);
+--ink:light-dark(#10292a,#e9f4f3);
+--soft:light-dark(#4b6667,#a9c3c2);
+--teal:#0e6b66;
+--teal2:light-dark(#e3f3f1,#123433);
+--sun:#f4b63a;
+--line:light-dark(#d6e7e5,#1f4645);
+--card:light-dark(#ffffff,#102a2a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+.demo{background:var(--sun);color:#2a1d00;font-size:14px;text-align:center;padding:8px 16px;font-weight:600}
+header{background:var(--teal);color:#fff}
+nav{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:16px 0}
+.logo{font-weight:800;font-size:20px;display:flex;align-items:center;gap:10px}
+.logo svg{width:30px;height:30px}
+nav ul{display:flex;gap:20px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav ul a{text-decoration:none;font-weight:600;opacity:.9}
+nav ul a:hover{opacity:1;text-decoration:underline}
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:32px;align-items:center;padding:36px 0 56px}
+h1{font-size:clamp(34px,5vw,52px);line-height:1.05;margin:0 0 16px;font-weight:800}
+.hero p{font-size:18px;margin:0 0 24px;max-width:34em;opacity:.95}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:999px;font-weight:700;text-decoration:none;border:0;cursor:pointer;font:inherit;font-weight:700}
+.btn.sun{background:var(--sun);color:#2a1d00}
+.btn.ghost{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px rgba(255,255,255,.7)}
+.btn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.facts{display:flex;gap:28px;flex-wrap:wrap;margin-top:28px}
+.facts b{display:block;font-size:26px}
+.facts span{font-size:14px;opacity:.85}
+.art svg{width:100%;height:auto;display:block}
+section{padding:64px 0}
+h2{font-size:clamp(28px,3.6vw,38px);line-height:1.1;margin:0 0 8px}
+.lead{color:var(--soft);margin:0 0 32px;max-width:42em}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:16px}
+.svc{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
+.svc h3{margin:0 0 6px;font-size:19px}
+.svc p{margin:0 0 14px;color:var(--soft);font-size:15px}
+.svc .p{font-weight:800;color:var(--teal);font-size:18px}
+:root[data-theme=dark] .svc .p{color:#5fd0c6}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .svc .p{color:#5fd0c6}}
+.band{background:var(--teal2)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:start}
+table{width:100%;border-collapse:collapse;font-size:16px}
+td{padding:12px 0;border-bottom:1px solid var(--line)}
+td:last-child{text-align:right;font-weight:700}
+.map{border-radius:18px;overflow:hidden;border:1px solid var(--line);background:var(--card)}
+.map svg{display:block;width:100%;height:auto}
+.addr{padding:16px 18px}
+.addr b{display:block}
+form{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;display:grid;gap:14px}
+label{font-weight:600;font-size:15px;display:grid;gap:6px}
+input,select,textarea{font:inherit;font-size:16px;padding:12px 14px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);min-height:48px}
+textarea{min-height:90px;resize:vertical}
+.out{display:none;background:var(--teal2);border-radius:12px;padding:14px;font-size:15px;white-space:pre-wrap}
+.out.on{display:block}
+.reviews{border:2px dashed var(--line);border-radius:18px;padding:22px;color:var(--soft)}
+details{border-bottom:1px solid var(--line);padding:14px 0}
+summary{cursor:pointer;font-weight:700;font-size:17px;min-height:44px;display:flex;align-items:center}
+details p{margin:8px 0 0;color:var(--soft)}
+footer{background:var(--teal);color:#fff;padding:32px 0;font-size:15px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.wa{position:fixed;right:16px;bottom:16px;width:58px;height:58px;border-radius:50%;background:#25a35a;color:#fff;display:grid;place-items:center;box-shadow:0 6px 18px rgba(0,0,0,.25);text-decoration:none}
+.wa svg{width:30px;height:30px}
+@media(max-width:820px){.hero,.two{grid-template-columns:minmax(0,1fr)}.art{order:-1;max-width:420px;margin:0 auto}}
+@media(prefers-reduced-motion:no-preference){.spark{animation:tw 2.4s ease-in-out infinite}@keyframes tw{50%{opacity:.25}}}
+</style>
+</head>
+<body>
+<div class="demo">Sitio de muestra: el nombre, precios, horario y teléfono son de ejemplo.</div>
+
+<header>
+  <div class="wrap">
+    <nav>
+      <div class="logo">
+        <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M9 4c3 0 4 1.5 7 1.5S20 4 23 4c4 0 6 3 6 7 0 5-2 7-3 12-.7 3.5-1.5 5-3 5-2 0-2-7-4-7h-2c-2 0-2 7-4 7-1.5 0-2.3-1.5-3-5C9 18 3 16 3 11c0-4 2-7 6-7z" fill="#fff"/></svg>
+        Consultorio Dental Ejemplo
+      </div>
+      <ul>
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#horario">Horario</a></li>
+        <li><a href="#cita">Agendar cita</a></li>
+        <li><a href="#preguntas">Preguntas</a></li>
+      </ul>
+    </nav>
+    <div class="hero">
+      <div>
+        <h1>Tu dentista en el centro de Ciudad Obregón</h1>
+        <p>Limpiezas, resinas, ortodoncia y blanqueamiento con cita a tu hora. Escríbenos por WhatsApp y te confirmamos el mismo día.</p>
+        <div class="btns">
+          <a class="btn sun" href="#cita">Agendar cita</a>
+          <a class="btn ghost" href="#servicios">Ver precios</a>
+        </div>
+        <div class="facts">
+          <div><b>Lun a sáb</b><span>con citas por la tarde</span></div>
+          <div><b>Tarjeta y efectivo</b><span>meses sin intereses en ortodoncia</span></div>
+        </div>
+      </div>
+      <div class="art" aria-hidden="true">
+        <svg viewBox="0 0 420 380">
+          <circle cx="210" cy="190" r="170" fill="#0b5c58"/>
+          <circle cx="210" cy="190" r="128" fill="#127c76"/>
+          <circle cx="330" cy="80" r="34" fill="#f4b63a"/>
+          <path d="M130 98c22 0 30 12 80 12s58-12 80-12c32 0 48 24 48 56 0 42-17 58-25 98-6 30-13 46-27 46-18 0-18-56-36-56h-20c-18 0-18 56-36 56-14 0-21-16-27-46-8-40-25-56-25-98 0-32 16-56 48-56z" fill="#fff"/>
+          <path d="M170 186q40 30 80 0" stroke="#0e6b66" stroke-width="9" fill="none" stroke-linecap="round"/>
+          <circle cx="178" cy="150" r="9" fill="#0e6b66"/><circle cx="242" cy="150" r="9" fill="#0e6b66"/>
+          <path d="M150 120c10-8 22-10 34-8" stroke="#d8eeeb" stroke-width="8" fill="none" stroke-linecap="round"/>
+          <g class="spark" fill="#f4b63a"><path d="M86 120l6 14 14 6-14 6-6 14-6-14-14-6 14-6z"/><path d="M334 250l5 11 11 5-11 5-5 11-5-11-11-5 11-5z"/></g>
+          <rect x="60" y="300" width="300" height="40" rx="20" fill="#f4b63a"/>
+          <text x="210" y="326" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-size="17" fill="#2a1d00">Primera revisión con diagnóstico</text>
+        </svg>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section id="servicios">
+    <div class="wrap">
+      <h2>Servicios y precios desde</h2>
+      <p class="lead">Precios de ejemplo. Cada consultorio pone los suyos; el precio final se confirma en la revisión.</p>
+      <div class="grid" id="svcs"></div>
+    </div>
+  </section>
+
+  <section class="band" id="horario">
+    <div class="wrap two">
+      <div>
+        <h2>Horario</h2>
+        <p class="lead">Atendemos con cita. Si es urgencia, escríbenos y te buscamos espacio.</p>
+        <table><tbody id="hrs"></tbody></table>
+      </div>
+      <div class="map">
+        <svg viewBox="0 0 400 220" aria-label="Mapa ilustrado de la ubicación">
+          <rect width="400" height="220" fill="#d9ece9"/>
+          <g stroke="#ffffff" stroke-width="14"><path d="M0 70h400M0 150h400M90 0v220M230 0v220M330 0v220"/></g>
+          <rect x="150" y="88" width="60" height="44" rx="6" fill="#b7dcd6"/>
+          <rect x="250" y="20" width="60" height="36" rx="6" fill="#b7dcd6"/>
+          <circle cx="245" cy="112" r="20" fill="#0e6b66"/><circle cx="245" cy="112" r="8" fill="#f4b63a"/>
+        </svg>
+        <div class="addr"><b>Centro, Ciudad Obregón, Sonora</b>Aquí va la dirección real y el botón "Cómo llegar" a Google Maps.</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="cita">
+    <div class="wrap two">
+      <div>
+        <h2>Agenda tu cita en un minuto</h2>
+        <p class="lead">Llena estos datos y se arma el mensaje para enviarlo por WhatsApp al consultorio. En el sitio real, el botón abre WhatsApp con el mensaje listo.</p>
+        <div class="reviews">
+          <b>Reseñas de Google</b><br>
+          Aquí se muestran las reseñas reales del consultorio en Google Maps, con su calificación.
+        </div>
+      </div>
+      <form id="f" novalidate>
+        <label>Nombre<input id="n" autocomplete="name" required></label>
+        <label>Servicio
+          <select id="s"></select>
+        </label>
+        <label>Día que prefieres<input id="d" type="date"></label>
+        <label>Horario
+          <select id="h"><option>Mañana</option><option>Tarde</option></select>
+        </label>
+        <label>Comentario (opcional)<textarea id="c"></textarea></label>
+        <button class="btn sun" type="submit">Preparar mensaje de WhatsApp</button>
+        <div class="out" id="o" aria-live="polite"></div>
+      </form>
+    </div>
+  </section>
+
+  <section class="band" id="preguntas">
+    <div class="wrap">
+      <h2>Preguntas frecuentes</h2>
+      <div id="faq"></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><b>Consultorio Dental Ejemplo</b><br>Ciudad Obregón, Sonora</div>
+    <div>WhatsApp de ejemplo: 644 000 0000</div>
+  </div>
+</footer>
+
+<a class="wa" href="#cita" aria-label="Agendar por WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.6 14.1c-.2.7-1.4 1.3-2 1.3-.5.1-1.2.1-1.9-.1-.4-.1-1-.3-1.7-.6-3-1.3-4.9-4.3-5.1-4.5-.1-.2-1.2-1.6-1.2-3s.8-2.2 1-2.5c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 1c.3.1.5.2.5.3.1.1.1.6-.1 1.3z"/></svg>
+</a>
+
+<script>
+{
+  const svcs=[
+    ["Limpieza dental","Retiro de sarro y pulido. Incluye revisión.","$450"],
+    ["Resina estética","Arreglo de caries del color de tu diente.","$600"],
+    ["Blanqueamiento","Sesión en consultorio con revisión previa.","$2,500"],
+    ["Ortodoncia","Brackets con plan de pagos mensual.","$1,200 al mes"],
+    ["Extracción simple","Con anestesia local y receta.","$700"],
+    ["Revisión y diagnóstico","Te decimos qué necesitas y cuánto cuesta.","$300"]
+  ];
+  const hrs=[["Lunes a viernes","9:00 a 19:00"],["Sábado","9:00 a 14:00"],["Domingo","Cerrado"]];
+  const faq=[
+    ["¿Necesito cita?","Sí. Escríbenos por WhatsApp y te damos el horario más cercano."],
+    ["¿Aceptan tarjeta?","Sí, tarjeta de débito, crédito y efectivo."],
+    ["¿Atienden niños?","Sí, desde los 3 años."],
+    ["¿Dan meses sin intereses?","En ortodoncia y tratamientos mayores, según la tarjeta."]
+  ];
+  const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+  document.getElementById('svcs').innerHTML=svcs.map(([t,d,p])=>`<div class="svc"><h3>${esc(t)}</h3><p>${esc(d)}</p><div class="p">Desde ${esc(p)}</div></div>`).join('');
+  document.getElementById('hrs').innerHTML=hrs.map(([a,b])=>`<tr><td>${esc(a)}</td><td>${esc(b)}</td></tr>`).join('');
+  document.getElementById('faq').innerHTML=faq.map(([q,a])=>`<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('');
+  document.getElementById('s').innerHTML=svcs.map(([t])=>`<option>${esc(t)}</option>`).join('');
+  const f=document.getElementById('f'),o=document.getElementById('o');
+  f.addEventListener('submit',e=>{
+    e.preventDefault();
+    const n=document.getElementById('n').value.trim();
+    if(!n){o.textContent='Escribe tu nombre para preparar el mensaje.';o.classList.add('on');return}
+    const d=document.getElementById('d').value;
+    let dia='cuando haya espacio';
+    if(d){const [y,m,dd]=d.split('-').map(Number);dia=new Date(y,m-1,dd).toLocaleDateString('es-MX',{weekday:'long',day:'numeric',month:'long'})}
+    const c=document.getElementById('c').value.trim();
+    const msg=`Hola, soy ${n}. Quiero una cita para ${document.getElementById('s').value}, el ${dia}, por la ${document.getElementById('h').value.toLowerCase()}.`+(c?` ${c}`:'');
+    o.textContent='Mensaje listo para WhatsApp:\n\n'+msg;
+    o.classList.add('on');
+  });
+}
+</script>
+</body>
+</html>
