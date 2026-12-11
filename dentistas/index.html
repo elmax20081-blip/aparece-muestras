@@ -53,6 +53,20 @@ h2{font-size:clamp(28px,3.6vw,38px);line-height:1.1;margin:0 0 8px}
 .svc .p{font-weight:800;color:var(--teal);font-size:18px}
 :root[data-theme=dark] .svc .p{color:#5fd0c6}
 @media (prefers-color-scheme:dark){:root:not([data-theme=light]) .svc .p{color:#5fd0c6}}
+.btn.wa-top{background:#25a35a;color:#fff;gap:8px;min-height:44px;padding:0 18px;box-shadow:0 2px 8px rgba(0,0,0,.18)}
+.btn.wa-top:hover{background:#1f8f4e}
+.wa-top svg{width:20px;height:20px;flex:none}
+.docs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:20px}
+.doc{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;display:grid;grid-template-columns:96px minmax(0,1fr);gap:18px;align-items:start}
+.doc svg{width:96px;height:96px;border-radius:50%;display:block}
+.doc h3{margin:0;font-size:20px}
+.doc .role{font-weight:700;color:var(--teal);margin:2px 0 10px}
+:root[data-theme=dark] .doc .role{color:#5fd0c6}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .doc .role{color:#5fd0c6}}
+.doc ul{margin:0;padding-left:18px;color:var(--soft);font-size:15px}
+.doc li{margin:2px 0}
+.doc .ced{display:inline-block;margin-top:12px;font-size:14px;font-weight:700;background:var(--teal2);border-radius:999px;padding:4px 12px}
+.note{color:var(--soft);font-size:14px;margin:18px 0 0}
 .band{background:var(--teal2)}
 .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:start}
 table{width:100%;border-collapse:collapse;font-size:16px}
@@ -92,10 +106,15 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
       </div>
       <ul>
         <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#doctores">Doctores</a></li>
         <li><a href="#horario">Horario</a></li>
         <li><a href="#cita">Agendar cita</a></li>
         <li><a href="#preguntas">Preguntas</a></li>
       </ul>
+      <a class="btn wa-top" id="waTop" href="#cita" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.6 14.1c-.2.7-1.4 1.3-2 1.3-.5.1-1.2.1-1.9-.1-.4-.1-1-.3-1.7-.6-3-1.3-4.9-4.3-5.1-4.5-.1-.2-1.2-1.6-1.2-3s.8-2.2 1-2.5c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 1c.3.1.5.2.5.3.1.1.1.6-.1 1.3z"/></svg>
+        Preguntar por WhatsApp
+      </a>
     </nav>
     <div class="hero">
       <div>
@@ -137,7 +156,16 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     </div>
   </section>
 
-  <section class="band" id="horario">
+  <section class="band" id="doctores">
+    <div class="wrap">
+      <h2>Conoce a tus doctores</h2>
+      <p class="lead">Te atiende un equipo con cédula profesional. Puedes verificarla en el Registro Nacional de Profesionistas de la SEP.</p>
+      <div class="docs" id="docs"></div>
+      <p class="note">Nombres y cédulas de ejemplo. En el sitio real van la foto, la formación y la cédula de cada doctor.</p>
+    </div>
+  </section>
+
+  <section id="horario">
     <div class="wrap two">
       <div>
         <h2>Horario</h2>
@@ -157,7 +185,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     </div>
   </section>
 
-  <section id="cita">
+  <section class="band" id="cita">
     <div class="wrap two">
       <div>
         <h2>Agenda tu cita en un minuto</h2>
@@ -183,7 +211,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     </div>
   </section>
 
-  <section class="band" id="preguntas">
+  <section id="preguntas">
     <div class="wrap">
       <h2>Preguntas frecuentes</h2>
       <div id="faq"></div>
@@ -219,10 +247,21 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     ["¿Atienden niños?","Sí, desde los 3 años."],
     ["¿Dan meses sin intereses?","En ortodoncia y tratamientos mayores, según la tarjeta."]
   ];
+  // WhatsApp del consultorio (52 + 10 dígitos). De ejemplo.
+  const WA="526440000000";
+  const docs=[
+    {n:"Dra. Nombre Apellido",r:"Cirujana dentista",c:"Cédula profesional 0000000",tone:"#f4b63a",
+     d:["Licenciatura en Cirujano Dentista","12 años de experiencia","Limpiezas, resinas, blanqueamiento y niños"]},
+    {n:"Dr. Nombre Apellido",r:"Ortodoncista",c:"Cédula de especialidad 0000000",tone:"#5fd0c6",
+     d:["Especialidad en Ortodoncia","Brackets metálicos, estéticos y alineadores","Plan de pagos mensual"]}
+  ];
   const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
   document.getElementById('svcs').innerHTML=svcs.map(([t,d,p])=>`<div class="svc"><h3>${esc(t)}</h3><p>${esc(d)}</p><div class="p">Desde ${esc(p)}</div></div>`).join('');
   document.getElementById('hrs').innerHTML=hrs.map(([a,b])=>`<tr><td>${esc(a)}</td><td>${esc(b)}</td></tr>`).join('');
   document.getElementById('faq').innerHTML=faq.map(([q,a])=>`<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('');
+  const face=t=>`<svg viewBox="0 0 96 96" aria-hidden="true"><rect width="96" height="96" fill="${t}"/><circle cx="48" cy="38" r="18" fill="#fff"/><path d="M14 96c2-22 16-32 34-32s32 10 34 32z" fill="#fff"/><path d="M38 66l10 10 10-10" fill="none" stroke="${t}" stroke-width="4"/></svg>`;
+  document.getElementById('docs').innerHTML=docs.map(x=>`<article class="doc">${face(x.tone)}<div><h3>${esc(x.n)}</h3><div class="role">${esc(x.r)}</div><ul>${x.d.map(i=>`<li>${esc(i)}</li>`).join('')}</ul><span class="ced">${esc(x.c)}</span></div></article>`).join('');
+  document.getElementById('waTop').href=`https://wa.me/${WA}?text=${encodeURIComponent('Hola, tengo una pregunta sobre el consultorio.')}`;
   document.getElementById('s').innerHTML=svcs.map(([t])=>`<option>${esc(t)}</option>`).join('');
   const f=document.getElementById('f'),o=document.getElementById('o');
   f.addEventListener('submit',e=>{
