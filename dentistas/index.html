@@ -1,283 +1,645 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es-MX">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sitio de muestra para dentistas</title>
-<meta name="claude:search" content="Página web de muestra para un consultorio dental en Ciudad Obregón: portada con ilustración de una sonrisa, servicios con precios desde, horario, ubicación, preguntas frecuentes y un formulario que arma un mensaje de WhatsApp para pedir cita. Diseño limpio en verde azulado con acento amarillo. Plantilla de sitio web para clínica dental o consultorio odontológico.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Clínica Dental Ejemplo · Odontología en Ciudad Obregón</title>
+<meta name="description" content="Odontología general y de especialidad en el centro de Ciudad Obregón: diseño de sonrisa, ortodoncia, implantes, blanqueamiento y odontología infantil. Agenda tu valoración por WhatsApp.">
+<meta name="theme-color" content="#183B46">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Clínica Dental Ejemplo · Ciudad Obregón">
+<meta property="og:description" content="Odontología general y de especialidad. Agenda tu valoración por WhatsApp.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1777331903190-341a3dd0441b?w=1200&h=630&fit=crop&q=75&auto=format">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23183B46'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='36' font-style='italic' fill='%23FAF9F6' text-anchor='middle'%3EE%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
-<style>
-:root{color-scheme:light dark;
---bg:light-dark(#ffffff,#0b1f1f);
---ink:light-dark(#10292a,#e9f4f3);
---soft:light-dark(#4b6667,#a9c3c2);
---teal:#0e6b66;
---teal2:light-dark(#e3f3f1,#123433);
---sun:#f4b63a;
---line:light-dark(#d6e7e5,#1f4645);
---card:light-dark(#ffffff,#102a2a)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip}
-a{color:inherit}
-.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
-.demo{background:var(--sun);color:#2a1d00;font-size:14px;text-align:center;padding:8px 16px;font-weight:600}
-header{background:var(--teal);color:#fff}
-nav{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:16px 0}
-.logo{font-weight:800;font-size:20px;display:flex;align-items:center;gap:10px}
-.logo svg{width:30px;height:30px}
-nav ul{display:flex;gap:20px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
-nav ul a{text-decoration:none;font-weight:600;opacity:.9}
-nav ul a:hover{opacity:1;text-decoration:underline}
-.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:32px;align-items:center;padding:36px 0 56px}
-h1{font-size:clamp(34px,5vw,52px);line-height:1.05;margin:0 0 16px;font-weight:800}
-.hero p{font-size:18px;margin:0 0 24px;max-width:34em;opacity:.95}
-.btns{display:flex;gap:12px;flex-wrap:wrap}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:999px;font-weight:700;text-decoration:none;border:0;cursor:pointer;font:inherit;font-weight:700}
-.btn.sun{background:var(--sun);color:#2a1d00}
-.btn.ghost{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px rgba(255,255,255,.7)}
-.btn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
-.facts{display:flex;gap:28px;flex-wrap:wrap;margin-top:28px}
-.facts b{display:block;font-size:26px}
-.facts span{font-size:14px;opacity:.85}
-.art svg{width:100%;height:auto;display:block}
-section{padding:64px 0}
-h2{font-size:clamp(28px,3.6vw,38px);line-height:1.1;margin:0 0 8px}
-.lead{color:var(--soft);margin:0 0 32px;max-width:42em}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:16px}
-.svc{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
-.svc h3{margin:0 0 6px;font-size:19px}
-.svc p{margin:0 0 14px;color:var(--soft);font-size:15px}
-.svc .p{font-weight:800;color:var(--teal);font-size:18px}
-:root[data-theme=dark] .svc .p{color:#5fd0c6}
-@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .svc .p{color:#5fd0c6}}
-.btn.wa-top{background:#25a35a;color:#fff;gap:8px;min-height:44px;padding:0 18px;box-shadow:0 2px 8px rgba(0,0,0,.18)}
-.btn.wa-top:hover{background:#1f8f4e}
-.wa-top svg{width:20px;height:20px;flex:none}
-.docs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:20px}
-.doc{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;display:grid;grid-template-columns:96px minmax(0,1fr);gap:18px;align-items:start}
-.doc svg{width:96px;height:96px;border-radius:50%;display:block}
-.doc h3{margin:0;font-size:20px}
-.doc .role{font-weight:700;color:var(--teal);margin:2px 0 10px}
-:root[data-theme=dark] .doc .role{color:#5fd0c6}
-@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .doc .role{color:#5fd0c6}}
-.doc ul{margin:0;padding-left:18px;color:var(--soft);font-size:15px}
-.doc li{margin:2px 0}
-.doc .ced{display:inline-block;margin-top:12px;font-size:14px;font-weight:700;background:var(--teal2);border-radius:999px;padding:4px 12px}
-.note{color:var(--soft);font-size:14px;margin:18px 0 0}
-@media(max-width:480px){.doc{grid-template-columns:60px minmax(0,1fr);gap:14px;padding:18px}.doc svg{width:60px;height:60px}}
-.band{background:var(--teal2)}
-.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:start}
-table{width:100%;border-collapse:collapse;font-size:16px}
-td{padding:12px 0;border-bottom:1px solid var(--line)}
-td:last-child{text-align:right;font-weight:700}
-.map{border-radius:18px;overflow:hidden;border:1px solid var(--line);background:var(--card)}
-.map svg{display:block;width:100%;height:auto}
-.addr{padding:16px 18px}
-.addr b{display:block}
-form{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;display:grid;gap:14px}
-label{font-weight:600;font-size:15px;display:grid;gap:6px}
-input,select,textarea{font:inherit;font-size:16px;padding:12px 14px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);min-height:48px}
-textarea{min-height:90px;resize:vertical}
-.out{display:none;background:var(--teal2);border-radius:12px;padding:14px;font-size:15px;white-space:pre-wrap}
-.out.on{display:block}
-.reviews{border:2px dashed var(--line);border-radius:18px;padding:22px;color:var(--soft)}
-details{border-bottom:1px solid var(--line);padding:14px 0}
-summary{cursor:pointer;font-weight:700;font-size:17px;min-height:44px;display:flex;align-items:center}
-details p{margin:8px 0 0;color:var(--soft)}
-footer{background:var(--teal);color:#fff;padding:32px 0;font-size:15px}
-footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
-.wa{position:fixed;right:16px;bottom:16px;width:58px;height:58px;border-radius:50%;background:#25a35a;color:#fff;display:grid;place-items:center;box-shadow:0 6px 18px rgba(0,0,0,.25);text-decoration:none}
-.wa svg{width:30px;height:30px}
-@media(max-width:820px){.hero,.two{grid-template-columns:minmax(0,1fr)}.art{order:-1;max-width:420px;margin:0 auto}}
-@media(prefers-reduced-motion:no-preference){.spark{animation:tw 2.4s ease-in-out infinite}@keyframes tw{50%{opacity:.25}}}
-</style>
+<link rel="preconnect" href="https://images.unsplash.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="https://images.unsplash.com/photo-1777331903190-341a3dd0441b?w=1400&q=72&auto=format" imagesrcset="https://images.unsplash.com/photo-1777331903190-341a3dd0441b?w=800&q=72&auto=format 800w, https://images.unsplash.com/photo-1777331903190-341a3dd0441b?w=1400&q=72&auto=format 1400w, https://images.unsplash.com/photo-1777331903190-341a3dd0441b?w=2000&q=72&auto=format 2000w" imagesizes="(max-width: 860px) 100vw, 58vw">
+<link rel="stylesheet" href="estilos.css">
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-<div class="demo">Sitio de muestra: el nombre, los precios y el horario son de ejemplo.</div>
+<a class="skip" href="#contenido">Saltar al contenido</a>
 
-<header>
-  <div class="wrap">
-    <nav>
-      <div class="logo">
-        <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M9 4c3 0 4 1.5 7 1.5S20 4 23 4c4 0 6 3 6 7 0 5-2 7-3 12-.7 3.5-1.5 5-3 5-2 0-2-7-4-7h-2c-2 0-2 7-4 7-1.5 0-2.3-1.5-3-5C9 18 3 16 3 11c0-4 2-7 6-7z" fill="#fff"/></svg>
-        Consultorio Dental Ejemplo
-      </div>
+<div class="demo-strip" role="note">
+  <span>Sitio de muestra hecho por <b>Aparece</b>. Nombre, textos y fotos son ilustrativos; cada clínica pone los suyos.</span>
+</div>
+
+<div class="progress" aria-hidden="true"><span></span></div>
+
+<header class="site-header" id="top">
+  <div class="wrap header-row">
+    <a class="logo" href="#inicio" aria-label="Clínica Dental Ejemplo, inicio">
+      <span class="logo-mark" aria-hidden="true">E</span>
+      <span class="logo-text"><b>Ejemplo</b><small>Clínica dental</small></span>
+    </a>
+    <nav class="main-nav" aria-label="Principal">
       <ul>
-        <li><a href="#servicios">Servicios</a></li>
-        <li><a href="#doctores">Doctores</a></li>
-        <li><a href="#horario">Horario</a></li>
-        <li><a href="#cita">Agendar cita</a></li>
-        <li><a href="#preguntas">Preguntas</a></li>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#nosotros">Nosotros</a></li>
+        <li><a href="#tratamientos">Tratamientos</a></li>
+        <li><a href="#especialistas">Especialistas</a></li>
+        <li><a href="#instalaciones">Instalaciones</a></li>
+        <li><a href="#contacto">Contacto</a></li>
       </ul>
-      <a class="btn wa-top" id="waTop" href="#cita" target="_blank" rel="noopener">
-        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.6 14.1c-.2.7-1.4 1.3-2 1.3-.5.1-1.2.1-1.9-.1-.4-.1-1-.3-1.7-.6-3-1.3-4.9-4.3-5.1-4.5-.1-.2-1.2-1.6-1.2-3s.8-2.2 1-2.5c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 1c.3.1.5.2.5.3.1.1.1.6-.1 1.3z"/></svg>
-        Preguntar por WhatsApp
-      </a>
     </nav>
-    <div class="hero">
-      <div>
-        <h1>Tu dentista en el centro de Ciudad Obregón</h1>
-        <p>Limpiezas, resinas, ortodoncia y blanqueamiento con cita a tu hora. Escríbenos por WhatsApp y te confirmamos el mismo día.</p>
-        <div class="btns">
-          <a class="btn sun" href="#cita">Agendar cita</a>
-          <a class="btn ghost" href="#servicios">Ver precios</a>
-        </div>
-        <div class="facts">
-          <div><b>Lun a sáb</b><span>con citas por la tarde</span></div>
-          <div><b>Tarjeta y efectivo</b><span>meses sin intereses en ortodoncia</span></div>
-        </div>
-      </div>
-      <div class="art" aria-hidden="true">
-        <svg viewBox="0 0 420 380">
-          <circle cx="210" cy="190" r="170" fill="#0b5c58"/>
-          <circle cx="210" cy="190" r="128" fill="#127c76"/>
-          <circle cx="330" cy="80" r="34" fill="#f4b63a"/>
-          <path d="M130 98c22 0 30 12 80 12s58-12 80-12c32 0 48 24 48 56 0 42-17 58-25 98-6 30-13 46-27 46-18 0-18-56-36-56h-20c-18 0-18 56-36 56-14 0-21-16-27-46-8-40-25-56-25-98 0-32 16-56 48-56z" fill="#fff"/>
-          <path d="M170 186q40 30 80 0" stroke="#0e6b66" stroke-width="9" fill="none" stroke-linecap="round"/>
-          <circle cx="178" cy="150" r="9" fill="#0e6b66"/><circle cx="242" cy="150" r="9" fill="#0e6b66"/>
-          <path d="M150 120c10-8 22-10 34-8" stroke="#d8eeeb" stroke-width="8" fill="none" stroke-linecap="round"/>
-          <g class="spark" fill="#f4b63a"><path d="M86 120l6 14 14 6-14 6-6 14-6-14-14-6 14-6z"/><path d="M334 250l5 11 11 5-11 5-5 11-5-11-11-5 11-5z"/></g>
-          <rect x="30" y="300" width="360" height="40" rx="20" fill="#f4b63a"/>
-          <text x="210" y="326" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-size="16" fill="#2a1d00">Primera revisión con diagnóstico</text>
-        </svg>
-      </div>
+    <div class="header-actions">
+      <a class="wa-link" data-wa="Hola, tengo una pregunta sobre la clínica." href="#contacto" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg><span>Preguntar por WhatsApp</span>
+      </a>
+      <a class="btn btn-primary btn-sm" href="#contacto">Agendar cita</a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu-movil" aria-label="Abrir menú">
+        <span></span><span></span>
+      </button>
     </div>
   </div>
 </header>
 
-<main>
-  <section id="servicios">
-    <div class="wrap">
-      <h2>Servicios y precios desde</h2>
-      <p class="lead">Precios de ejemplo. Cada consultorio pone los suyos; el precio final se confirma en la revisión.</p>
-      <div class="grid" id="svcs"></div>
-    </div>
-  </section>
+<div class="mobile-menu" id="menu-movil" hidden>
+  <nav aria-label="Menú móvil">
+    <ol>
+      <li><a href="#inicio"><i>01</i>Inicio</a></li>
+      <li><a href="#nosotros"><i>02</i>Nosotros</a></li>
+      <li><a href="#tratamientos"><i>03</i>Tratamientos</a></li>
+      <li><a href="#especialistas"><i>04</i>Especialistas</a></li>
+      <li><a href="#instalaciones"><i>05</i>Instalaciones</a></li>
+      <li><a href="#contacto"><i>06</i>Contacto</a></li>
+    </ol>
+  </nav>
+  <div class="mobile-menu-foot">
+    <a class="btn btn-light" href="#contacto">Agendar una cita</a>
+    <a class="btn btn-outline-light" data-wa="Hola, tengo una pregunta sobre la clínica." href="#contacto" target="_blank" rel="noopener">Preguntar por WhatsApp</a>
+    <p>Centro, Ciudad Obregón · Lunes a sábado</p>
+  </div>
+</div>
 
-  <section class="band" id="doctores">
-    <div class="wrap">
-      <h2>Conoce a tus doctores</h2>
-      <p class="lead">Te atiende un equipo con cédula profesional. Puedes verificarla en el Registro Nacional de Profesionistas de la SEP.</p>
-      <div class="docs" id="docs"></div>
-      <p class="note">Nombres y cédulas de ejemplo. En el sitio real van la foto, la formación y la cédula de cada doctor.</p>
-    </div>
-  </section>
+<main id="contenido">
 
-  <section id="horario">
-    <div class="wrap two">
-      <div>
-        <h2>Horario</h2>
-        <p class="lead">Atendemos con cita. Si es urgencia, escríbenos y te buscamos espacio.</p>
-        <table><tbody id="hrs"></tbody></table>
+  <!-- HERO -->
+  <section class="hero" id="inicio">
+    <div class="hero-text">
+      <p class="kicker reveal">Odontología general y de especialidad · Ciudad Obregón</p>
+      <h1 class="reveal">Tu sonrisa, atendida <em>con calma</em> y precisión.</h1>
+      <p class="hero-sub reveal">En el centro de Ciudad Obregón. Antes de empezar cualquier tratamiento te explicamos qué tienes, qué opciones hay y cuánto cuesta.</p>
+      <div class="hero-actions reveal">
+        <a class="btn btn-primary" href="#contacto">Agendar una cita</a>
+        <a class="btn btn-ghost" href="#tratamientos">Conocer tratamientos</a>
       </div>
-      <div class="map">
-        <svg viewBox="0 0 400 220" aria-label="Mapa ilustrado de la ubicación">
-          <rect width="400" height="220" fill="#d9ece9"/>
-          <g stroke="#ffffff" stroke-width="14"><path d="M0 70h400M0 150h400M90 0v220M230 0v220M330 0v220"/></g>
-          <rect x="150" y="88" width="60" height="44" rx="6" fill="#b7dcd6"/>
-          <rect x="250" y="20" width="60" height="36" rx="6" fill="#b7dcd6"/>
-          <circle cx="245" cy="112" r="20" fill="#0e6b66"/><circle cx="245" cy="112" r="8" fill="#f4b63a"/>
-        </svg>
-        <div class="addr"><b>Centro, Ciudad Obregón, Sonora</b>Aquí va la dirección real y el botón "Cómo llegar" a Google Maps.</div>
+      <dl class="hero-facts reveal">
+        <div><dt>Horario</dt><dd>Lunes a sábado, con cita</dd></div>
+        <div><dt>Ubicación</dt><dd>Centro, Cd. Obregón</dd></div>
+        <div><dt>Respuesta</dt><dd>Por WhatsApp, el mismo día</dd></div>
+      </dl>
+    </div>
+    <div class="hero-media">
+      <figure class="hero-photo img-reveal">
+        <img src="https://images.unsplash.com/photo-1777331903190-341a3dd0441b?w=1400&q=72&auto=format"
+             srcset="https://images.unsplash.com/photo-1777331903190-341a3dd0441b?w=800&q=72&auto=format 800w, https://images.unsplash.com/photo-1777331903190-341a3dd0441b?w=1400&q=72&auto=format 1400w, https://images.unsplash.com/photo-1777331903190-341a3dd0441b?w=2000&q=72&auto=format 2000w"
+             sizes="(max-width: 860px) 100vw, 58vw" width="1400" height="1050" fetchpriority="high"
+             alt="Dentista conversando con una paciente sentada en el sillón dental" data-parallax="0.06">
+      </figure>
+      <aside class="hero-tile">
+        <span class="tile-label">Primera valoración</span>
+        <p>Revisión, diagnóstico y tu plan de tratamiento por escrito.</p>
+        <a class="link-arrow" href="#experiencia">Cómo es tu primera cita</a>
+      </aside>
+    </div>
+    <a class="scroll-cue" href="#confianza" aria-label="Bajar a la siguiente sección"><span></span></a>
+  </section>
+
+  <!-- CONFIANZA -->
+  <section class="trust" id="confianza" aria-labelledby="trust-title">
+    <div class="wrap">
+      <h2 class="sr-only" id="trust-title">Por qué atenderte con nosotros</h2>
+      <ul class="trust-list">
+        <li class="reveal">
+          <svg viewBox="0 0 32 32" aria-hidden="true"><use href="#i-people"/></svg>
+          <b>Especialistas por área</b>
+          <span>Ortodoncia, endodoncia e implantes con quien se dedica a cada uno.</span>
+        </li>
+        <li class="reveal">
+          <svg viewBox="0 0 32 32" aria-hidden="true"><use href="#i-chat"/></svg>
+          <b>Atención personalizada</b>
+          <span>Una persona da seguimiento a tu tratamiento de principio a fin.</span>
+        </li>
+        <li class="reveal">
+          <svg viewBox="0 0 32 32" aria-hidden="true"><use href="#i-scan"/></svg>
+          <b>Diagnóstico digital</b>
+          <span>Radiografía y fotografía clínica para que veas lo mismo que el doctor.</span>
+        </li>
+        <li class="reveal">
+          <svg viewBox="0 0 32 32" aria-hidden="true"><use href="#i-shield"/></svg>
+          <b>Protocolo de esterilización</b>
+          <span>Instrumental empaquetado y abierto frente a ti en cada consulta.</span>
+        </li>
+        <li class="reveal">
+          <svg viewBox="0 0 32 32" aria-hidden="true"><use href="#i-card"/></svg>
+          <b>Pagos claros</b>
+          <span>Presupuesto por escrito. Tarjeta, efectivo y meses sin intereses.</span>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- TRATAMIENTOS -->
+  <section class="treatments" id="tratamientos" aria-labelledby="tr-title">
+    <div class="wrap">
+      <header class="section-head split-head">
+        <div>
+          <p class="kicker reveal">Tratamientos</p>
+          <h2 class="reveal" id="tr-title">Del chequeo de rutina <em>a una sonrisa nueva.</em></h2>
+        </div>
+        <p class="section-intro reveal">Nueve tratamientos, un mismo criterio: primero el diagnóstico y después la propuesta. El precio final se confirma en tu valoración.</p>
+      </header>
+
+      <div class="tr-grid">
+        <article class="tr tr-feature">
+          <button class="tr-open" type="button" data-tr="sonrisa" aria-label="Más información sobre Diseño de sonrisa"></button>
+          <figure class="tr-photo img-reveal"><img loading="lazy" src="https://images.unsplash.com/photo-1489278353717-f64c6ee8a4d2?w=1100&q=70&auto=format" srcset="https://images.unsplash.com/photo-1489278353717-f64c6ee8a4d2?w=700&q=70&auto=format 700w, https://images.unsplash.com/photo-1489278353717-f64c6ee8a4d2?w=1100&q=70&auto=format 1100w" sizes="(max-width: 860px) 100vw, 55vw" width="1100" height="1375" alt="Mujer sonriendo con naturalidad"></figure>
+          <div class="tr-body">
+            <span class="tr-num">01</span>
+            <h3>Diseño de sonrisa</h3>
+            <p>Planeamos forma, color y proporción de tus dientes con fotografías y una simulación antes de tocar nada.</p>
+            <span class="tr-more">Conocer más</span>
+          </div>
+        </article>
+
+        <article class="tr tr-wide">
+          <button class="tr-open" type="button" data-tr="ortodoncia" aria-label="Más información sobre Ortodoncia"></button>
+          <figure class="tr-photo img-reveal"><img loading="lazy" src="https://images.unsplash.com/photo-1564420228450-d9a5bc8d6565?w=900&q=70&auto=format" width="900" height="600" alt="Manos sosteniendo alineadores dentales transparentes"></figure>
+          <div class="tr-body">
+            <span class="tr-num">02</span>
+            <h3>Ortodoncia</h3>
+            <p>Brackets metálicos, estéticos o alineadores transparentes, con plan de pagos mensual.</p>
+            <span class="tr-more">Conocer más</span>
+          </div>
+        </article>
+
+        <article class="tr tr-wide">
+          <button class="tr-open" type="button" data-tr="implantes" aria-label="Más información sobre Implantes dentales"></button>
+          <figure class="tr-photo img-reveal"><img loading="lazy" src="https://images.unsplash.com/photo-1771442873035-474765b40ac6?w=900&q=70&auto=format" width="900" height="600" alt="Mano con guante sosteniendo un implante dental con su corona"></figure>
+          <div class="tr-body">
+            <span class="tr-num">03</span>
+            <h3>Implantes dentales</h3>
+            <p>Reponemos una o varias piezas con un implante fijo que se ve y se usa como un diente propio.</p>
+            <span class="tr-more">Conocer más</span>
+          </div>
+        </article>
+
+        <article class="tr tr-a">
+          <button class="tr-open" type="button" data-tr="blanqueamiento" aria-label="Más información sobre Blanqueamiento"></button>
+          <figure class="tr-photo img-reveal"><img loading="lazy" src="https://images.unsplash.com/photo-1677026010083-78ec7f1b84ed?w=800&q=70&auto=format" width="800" height="600" alt="Primer plano de una sonrisa con dientes blancos"></figure>
+          <div class="tr-body">
+            <span class="tr-num">04</span>
+            <h3>Blanqueamiento</h3>
+            <p>Sesión en consultorio con revisión previa de encías y sensibilidad.</p>
+            <span class="tr-more">Conocer más</span>
+          </div>
+        </article>
+
+        <article class="tr tr-b">
+          <button class="tr-open" type="button" data-tr="limpieza" aria-label="Más información sobre Limpieza dental"></button>
+          <figure class="tr-photo img-reveal"><img loading="lazy" src="https://images.unsplash.com/photo-1606811856475-5e6fcdc6e509?w=800&q=70&auto=format" width="800" height="1000" alt="Espejo dental y explorador sobre una superficie blanca"></figure>
+          <div class="tr-body">
+            <span class="tr-num">05</span>
+            <h3>Limpieza dental</h3>
+            <p>Retiro de sarro, pulido y revisión completa. La base de todo lo demás.</p>
+            <span class="tr-more">Conocer más</span>
+          </div>
+        </article>
+
+        <article class="tr tr-c">
+          <button class="tr-open" type="button" data-tr="endodoncia" aria-label="Más información sobre Endodoncia"></button>
+          <figure class="tr-photo img-reveal"><img loading="lazy" src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?w=800&q=70&auto=format" width="800" height="600" alt="Especialista revisando radiografías dentales"></figure>
+          <div class="tr-body">
+            <span class="tr-num">06</span>
+            <h3>Endodoncia</h3>
+            <p>Tratamiento de conductos para salvar un diente con dolor o infección.</p>
+            <span class="tr-more">Conocer más</span>
+          </div>
+        </article>
+
+        <article class="tr tr-d">
+          <button class="tr-open" type="button" data-tr="infantil" aria-label="Más información sobre Odontología infantil"></button>
+          <figure class="tr-photo img-reveal"><img loading="lazy" src="https://images.unsplash.com/photo-1631051103633-24959376b92d?w=800&q=70&auto=format" width="800" height="1000" alt="Niño sonriendo sentado en el sillón dental"></figure>
+          <div class="tr-body">
+            <span class="tr-num">07</span>
+            <h3>Odontología infantil</h3>
+            <p>Primeras visitas sin miedo, desde los 3 años, con explicaciones a su medida.</p>
+            <span class="tr-more">Conocer más</span>
+          </div>
+        </article>
+
+        <article class="tr tr-e">
+          <button class="tr-open" type="button" data-tr="protesis" aria-label="Más información sobre Prótesis dentales"></button>
+          <figure class="tr-photo img-reveal"><img loading="lazy" src="https://images.unsplash.com/photo-1593022356769-11f762e25ed9?w=800&q=70&auto=format" width="800" height="600" alt="Modelo dental con implante y coronas"></figure>
+          <div class="tr-body">
+            <span class="tr-num">08</span>
+            <h3>Prótesis dentales</h3>
+            <p>Coronas, puentes y prótesis removibles hechas a la medida de tu mordida.</p>
+            <span class="tr-more">Conocer más</span>
+          </div>
+        </article>
+
+        <article class="tr tr-f">
+          <button class="tr-open" type="button" data-tr="estetica" aria-label="Más información sobre Estética dental"></button>
+          <figure class="tr-photo img-reveal"><img loading="lazy" src="https://images.unsplash.com/photo-1609840114035-3c981b782dfe?w=800&q=70&auto=format" width="800" height="600" alt="Persona colocándose un alineador dental transparente"></figure>
+          <div class="tr-body">
+            <span class="tr-num">09</span>
+            <h3>Estética dental</h3>
+            <p>Resinas del color de tu diente, carillas y contorneado para detalles que te incomodan.</p>
+            <span class="tr-more">Conocer más</span>
+          </div>
+        </article>
       </div>
     </div>
   </section>
 
-  <section class="band" id="cita">
-    <div class="wrap two">
-      <div>
-        <h2>Agenda tu cita en un minuto</h2>
-        <p class="lead">Llena estos datos y se arma el mensaje para enviarlo por WhatsApp al consultorio. En el sitio real, el botón abre WhatsApp con el mensaje listo.</p>
-        <div class="reviews">
-          <b>Reseñas de Google</b><br>
-          Aquí se muestran las reseñas reales del consultorio en Google Maps, con su calificación.
+  <!-- NOSOTROS -->
+  <section class="about" id="nosotros" aria-labelledby="about-title">
+    <div class="wrap about-grid">
+      <figure class="about-photo img-reveal">
+        <img loading="lazy" src="https://images.unsplash.com/photo-1606811811225-10635e4c9a39?w=1100&q=70&auto=format" srcset="https://images.unsplash.com/photo-1606811811225-10635e4c9a39?w=700&q=70&auto=format 700w, https://images.unsplash.com/photo-1606811811225-10635e4c9a39?w=1100&q=70&auto=format 1100w" sizes="(max-width: 860px) 100vw, 50vw" width="1100" height="825" alt="Dentista explicando un plan de tratamiento a una paciente frente a la pantalla" data-parallax="0.04">
+      </figure>
+      <div class="about-text">
+        <p class="kicker reveal">Nosotros</p>
+        <h2 class="reveal" id="about-title">Odontología que <em>explica</em> antes de tratar.</h2>
+        <p class="lead reveal">Abrimos la clínica con una idea sencilla: nadie debería salir del dentista sin entender qué le hicieron ni por qué. Aquí va la historia real de la clínica, en dos o tres frases.</p>
+        <ol class="values">
+          <li class="reveal"><span>01</span><div><h3>Filosofía</h3><p>Tratar lo necesario, en el orden correcto, sin vender de más.</p></div></li>
+          <li class="reveal"><span>02</span><div><h3>Misión</h3><p>Que cada paciente cuide su salud dental con información clara y un trato cercano.</p></div></li>
+          <li class="reveal"><span>03</span><div><h3>Valores</h3><p>Honestidad en el diagnóstico, puntualidad en la cita y limpieza sin excepciones.</p></div></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- ESPECIALISTAS -->
+  <section class="team" id="especialistas" aria-labelledby="team-title">
+    <div class="wrap">
+      <header class="section-head split-head">
+        <div>
+          <p class="kicker reveal">Especialistas</p>
+          <h2 class="reveal" id="team-title">Las personas <em>detrás de tu sonrisa.</em></h2>
+        </div>
+        <p class="section-intro reveal">Cada especialista tiene cédula profesional, que puedes verificar en el Registro Nacional de Profesionistas de la SEP.</p>
+      </header>
+      <div class="team-grid">
+        <article class="doc reveal">
+          <div class="doc-photo" role="img" aria-label="Espacio para la fotografía profesional del especialista">
+            <svg viewBox="0 0 120 150" aria-hidden="true"><circle cx="60" cy="56" r="24"/><path d="M14 150c4-34 22-52 46-52s42 18 46 52"/></svg>
+            <span>Fotografía del especialista</span>
+          </div>
+          <div class="doc-body">
+            <p class="doc-role">Cirujano dentista · Odontología general</p>
+            <h3>Nombre del especialista</h3>
+            <dl>
+              <div><dt>Formación</dt><dd>Universidad y año de titulación</dd></div>
+              <div><dt>Experiencia</dt><dd>Años de práctica y áreas de enfoque</dd></div>
+              <div><dt>Cédula</dt><dd>Número de cédula profesional</dd></div>
+            </dl>
+            <p class="doc-bio">Dos líneas de presentación en primera persona: por qué eligió la odontología y cómo trabaja con sus pacientes.</p>
+          </div>
+        </article>
+        <article class="doc reveal">
+          <div class="doc-photo" role="img" aria-label="Espacio para la fotografía profesional del especialista">
+            <svg viewBox="0 0 120 150" aria-hidden="true"><circle cx="60" cy="56" r="24"/><path d="M14 150c4-34 22-52 46-52s42 18 46 52"/></svg>
+            <span>Fotografía del especialista</span>
+          </div>
+          <div class="doc-body">
+            <p class="doc-role">Especialista en ortodoncia</p>
+            <h3>Nombre del especialista</h3>
+            <dl>
+              <div><dt>Formación</dt><dd>Especialidad, institución y año</dd></div>
+              <div><dt>Experiencia</dt><dd>Años de práctica y tratamientos</dd></div>
+              <div><dt>Cédula</dt><dd>Número de cédula de especialidad</dd></div>
+            </dl>
+            <p class="doc-bio">Dos líneas de presentación: su enfoque con brackets y alineadores, y cómo acompaña a pacientes jóvenes y adultos.</p>
+          </div>
+        </article>
+        <article class="doc reveal">
+          <div class="doc-photo" role="img" aria-label="Espacio para la fotografía profesional del especialista">
+            <svg viewBox="0 0 120 150" aria-hidden="true"><circle cx="60" cy="56" r="24"/><path d="M14 150c4-34 22-52 46-52s42 18 46 52"/></svg>
+            <span>Fotografía del especialista</span>
+          </div>
+          <div class="doc-body">
+            <p class="doc-role">Especialista en endodoncia e implantes</p>
+            <h3>Nombre del especialista</h3>
+            <dl>
+              <div><dt>Formación</dt><dd>Especialidad, institución y año</dd></div>
+              <div><dt>Experiencia</dt><dd>Años de práctica y tratamientos</dd></div>
+              <div><dt>Cédula</dt><dd>Número de cédula de especialidad</dd></div>
+            </dl>
+            <p class="doc-bio">Dos líneas de presentación: cómo explica los tratamientos complejos y qué cuida para que sean cómodos.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- INSTALACIONES -->
+  <section class="facilities" id="instalaciones" aria-labelledby="fac-title">
+    <div class="wrap">
+      <header class="section-head split-head">
+        <div>
+          <p class="kicker reveal">Instalaciones y tecnología</p>
+          <h2 class="reveal" id="fac-title">Un espacio pensado <em>para estar tranquilo.</em></h2>
+        </div>
+        <p class="section-intro reveal">Consultorios con luz natural, equipo actualizado y una sala de espera donde no se siente que estás en un hospital. Toca una foto para verla completa.</p>
+      </header>
+      <div class="gallery">
+        <button class="g-item g-1" type="button" data-full="https://images.unsplash.com/photo-1609207825181-52d3214556dd?w=2000&q=75&auto=format" aria-label="Ver foto: consultorio con muro de piedra y luz natural">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1609207825181-52d3214556dd?w=1200&q=70&auto=format" width="1200" height="800" alt="Consultorio con muro de piedra, sillón dental y ventanal con luz natural">
+        </button>
+        <button class="g-item g-2" type="button" data-full="https://images.unsplash.com/photo-1704455306251-b4634215d98f?w=2000&q=75&auto=format" aria-label="Ver foto: consultorio luminoso">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1704455306251-b4634215d98f?w=900&q=70&auto=format" width="900" height="600" alt="Consultorio luminoso con sillón dental y piso de madera">
+        </button>
+        <button class="g-item g-3" type="button" data-full="https://images.unsplash.com/photo-1581982231900-6a1a46b744c9?w=2000&q=75&auto=format" aria-label="Ver foto: sala de espera">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1581982231900-6a1a46b744c9?w=900&q=70&auto=format" width="900" height="600" alt="Sala de espera con sillones acolchados">
+        </button>
+        <button class="g-item g-4" type="button" data-full="https://images.unsplash.com/photo-1600170311833-c2cf5280ce49?w=2000&q=75&auto=format" aria-label="Ver foto: escáner dental digital">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1600170311833-c2cf5280ce49?w=900&q=70&auto=format" width="900" height="600" alt="Dentista señalando un escaneo dental en una tableta">
+        </button>
+        <button class="g-item g-5" type="button" data-full="https://images.unsplash.com/photo-1598256989800-fe5f95da9787?w=2000&q=75&auto=format" aria-label="Ver foto: sillón dental">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1598256989800-fe5f95da9787?w=900&q=70&auto=format" width="900" height="600" alt="Sillón dental con equipo en un consultorio iluminado">
+        </button>
+        <button class="g-item g-6" type="button" data-full="https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=2000&q=75&auto=format" aria-label="Ver foto: área de atención">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=900&q=70&auto=format" width="900" height="600" alt="Área de atención con sillón dental y mobiliario blanco">
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCIA -->
+  <section class="journey" id="experiencia" aria-labelledby="jr-title">
+    <div class="wrap">
+      <header class="section-head">
+        <p class="kicker reveal">Tu primera visita</p>
+        <h2 class="reveal" id="jr-title">Cuatro pasos, <em>sin sorpresas.</em></h2>
+      </header>
+      <ol class="steps">
+        <li class="reveal"><span class="step-n">1</span><h3>Agenda tu primera cita</h3><p>Por WhatsApp o con el formulario. Te confirmamos día y hora.</p></li>
+        <li class="reveal"><span class="step-n">2</span><h3>Recibe una valoración</h3><p>Revisión completa, radiografía si hace falta y fotos para que veas lo mismo que el doctor.</p></li>
+        <li class="reveal"><span class="step-n">3</span><h3>Conoce tu plan</h3><p>Opciones, tiempos y presupuesto por escrito. Tú decides con calma.</p></li>
+        <li class="reveal"><span class="step-n">4</span><h3>Comienza tu atención</h3><p>Citas a tu horario y seguimiento de la misma persona hasta terminar.</p></li>
+      </ol>
+      <div class="hours-block">
+        <div class="reveal">
+          <h3>Horario</h3>
+          <table>
+            <tbody>
+              <tr><th scope="row">Lunes a viernes</th><td>9:00 a 19:00</td></tr>
+              <tr><th scope="row">Sábado</th><td>9:00 a 14:00</td></tr>
+              <tr><th scope="row">Domingo</th><td>Cerrado</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="reveal">
+          <h3>Precios de referencia</h3>
+          <table>
+            <tbody>
+              <tr><th scope="row">Valoración y diagnóstico</th><td>desde $300</td></tr>
+              <tr><th scope="row">Limpieza dental</th><td>desde $450</td></tr>
+              <tr><th scope="row">Resina estética</th><td>desde $600</td></tr>
+              <tr><th scope="row">Ortodoncia</th><td>desde $1,200 al mes</td></tr>
+            </tbody>
+          </table>
         </div>
       </div>
-      <form id="f" novalidate>
-        <label>Nombre<input id="n" autocomplete="name" required></label>
-        <label>Servicio
-          <select id="s"></select>
-        </label>
-        <label>Día que prefieres<input id="d" type="date"></label>
-        <label>Horario
-          <select id="h"><option>Mañana</option><option>Tarde</option></select>
-        </label>
-        <label>Comentario (opcional)<textarea id="c"></textarea></label>
-        <button class="btn sun" type="submit">Preparar mensaje de WhatsApp</button>
-        <div class="out" id="o" aria-live="polite"></div>
-      </form>
     </div>
   </section>
 
-  <section id="preguntas">
-    <div class="wrap">
-      <h2>Preguntas frecuentes</h2>
-      <div id="faq"></div>
+  <!-- TESTIMONIOS -->
+  <section class="voices" id="testimonios" aria-labelledby="vo-title">
+    <div class="wrap voices-grid">
+      <div>
+        <p class="kicker reveal">Testimonios</p>
+        <h2 class="reveal" id="vo-title">Lo que dicen <em>nuestros pacientes.</em></h2>
+        <p class="voices-note reveal">Testimonios de ejemplo. En el sitio real aquí van las reseñas de Google de la clínica, con su calificación.</p>
+      </div>
+      <figure class="quote-main reveal">
+        <blockquote><p>“Llegué con miedo después de años sin ir al dentista. Me explicaron todo con fotos y me dieron el presupuesto completo desde el primer día.”</p></blockquote>
+        <figcaption><b>Paciente de ejemplo</b> · Limpieza y resinas</figcaption>
+      </figure>
+      <div class="quote-side">
+        <figure class="reveal">
+          <blockquote><p>“Mi hija ya pide ir a sus revisiones. Eso lo dice todo.”</p></blockquote>
+          <figcaption><b>Paciente de ejemplo</b> · Odontología infantil</figcaption>
+        </figure>
+        <figure class="reveal">
+          <blockquote><p>“Puntuales, todo limpio y me respondieron por WhatsApp el mismo día.”</p></blockquote>
+          <figcaption><b>Paciente de ejemplo</b> · Ortodoncia</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- PREGUNTAS -->
+  <section class="faq" id="preguntas" aria-labelledby="faq-title">
+    <div class="wrap faq-grid">
+      <div>
+        <p class="kicker reveal">Preguntas frecuentes</p>
+        <h2 class="reveal" id="faq-title">Antes de <em>tu cita.</em></h2>
+      </div>
+      <div class="faq-list">
+        <details class="reveal"><summary>¿Necesito cita?</summary><p>Sí. Escríbenos por WhatsApp o llena el formulario y te damos el horario más cercano. Si es urgencia, te buscamos espacio el mismo día.</p></details>
+        <details class="reveal"><summary>¿Aceptan tarjeta?</summary><p>Sí: débito, crédito y efectivo. En ortodoncia y tratamientos mayores hay meses sin intereses, según tu banco.</p></details>
+        <details class="reveal"><summary>¿Atienden niños?</summary><p>Sí, desde los 3 años. La primera visita es corta y tranquila para que se acostumbren.</p></details>
+        <details class="reveal"><summary>¿Cuánto cuesta la primera valoración?</summary><p>Desde $300. Incluye revisión, diagnóstico y tu plan de tratamiento con presupuesto por escrito.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta" aria-labelledby="cta-title">
+    <figure class="cta-photo">
+      <img loading="lazy" src="https://images.unsplash.com/photo-1698749778813-ad5f2814e50f?w=1800&q=70&auto=format" srcset="https://images.unsplash.com/photo-1698749778813-ad5f2814e50f?w=900&q=70&auto=format 900w, https://images.unsplash.com/photo-1698749778813-ad5f2814e50f?w=1800&q=70&auto=format 1800w" sizes="100vw" width="1800" height="1200" alt="" data-parallax="0.08">
+    </figure>
+    <div class="wrap cta-inner">
+      <h2 class="reveal" id="cta-title">¿Hace cuánto <em>no te revisas?</em></h2>
+      <p class="reveal">Agenda una valoración. En una sola visita sabrás cómo está tu boca y qué conviene hacer primero.</p>
+      <div class="hero-actions reveal">
+        <a class="btn btn-light" href="#contacto">Agendar una cita</a>
+        <a class="btn btn-outline-light" data-wa="Hola, quiero agendar una valoración." href="#contacto" target="_blank" rel="noopener">Escribir por WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section class="contact" id="contacto" aria-labelledby="ct-title">
+    <div class="wrap contact-grid">
+      <div class="contact-info">
+        <p class="kicker reveal">Contacto y ubicación</p>
+        <h2 class="reveal" id="ct-title">Agenda <em>tu cita.</em></h2>
+        <ul class="contact-list">
+          <li class="reveal"><span>Dirección</span><p>Calle y colonia de la clínica<br>Centro, Ciudad Obregón, Sonora</p></li>
+          <li class="reveal"><span>WhatsApp y teléfono</span><p><a class="u" data-wa="Hola, tengo una pregunta sobre la clínica." href="#contacto" target="_blank" rel="noopener">644 159 1093</a></p></li>
+          <li class="reveal"><span>Correo</span><p>contacto@tuclinica.mx</p></li>
+          <li class="reveal"><span>Horario</span><p>Lunes a viernes 9:00 a 19:00<br>Sábado 9:00 a 14:00</p></li>
+        </ul>
+        <div class="map reveal">
+          <iframe title="Mapa del centro de Ciudad Obregón" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Centro,+Ciudad+Obreg%C3%B3n,+Sonora&z=15&output=embed"></iframe>
+          <a class="link-arrow" href="https://www.google.com/maps/search/?api=1&query=Centro,+Ciudad+Obreg%C3%B3n,+Sonora" target="_blank" rel="noopener">Cómo llegar</a>
+        </div>
+      </div>
+
+      <form class="booking" id="booking" novalidate>
+        <h3>Solicita tu cita</h3>
+        <p class="form-intro">Llena tus datos y te preparamos el mensaje para mandarlo por WhatsApp. Te confirmamos el mismo día.</p>
+        <div class="field">
+          <label for="f-name">Nombre completo</label>
+          <input id="f-name" name="nombre" autocomplete="name" required>
+          <p class="err" id="e-name" hidden>Escribe tu nombre.</p>
+        </div>
+        <div class="field">
+          <label for="f-phone">Teléfono</label>
+          <input id="f-phone" name="telefono" type="tel" inputmode="tel" autocomplete="tel" required>
+          <p class="err" id="e-phone" hidden>Escribe un teléfono de 10 dígitos.</p>
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label for="f-treat">Tratamiento</label>
+            <select id="f-treat" name="tratamiento">
+              <option>Valoración general</option>
+              <option>Diseño de sonrisa</option>
+              <option>Ortodoncia</option>
+              <option>Implantes dentales</option>
+              <option>Blanqueamiento</option>
+              <option>Limpieza dental</option>
+              <option>Endodoncia</option>
+              <option>Odontología infantil</option>
+              <option>Prótesis dentales</option>
+              <option>Estética dental</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="f-date">Día que prefieres</label>
+            <input id="f-date" name="dia" type="date">
+          </div>
+        </div>
+        <fieldset class="field">
+          <legend>Horario</legend>
+          <div class="seg">
+            <label><input type="radio" name="horario" value="mañana" checked><span>Mañana</span></label>
+            <label><input type="radio" name="horario" value="tarde"><span>Tarde</span></label>
+          </div>
+        </fieldset>
+        <div class="field">
+          <label for="f-msg">Comentario <small>(opcional)</small></label>
+          <textarea id="f-msg" name="comentario" rows="3"></textarea>
+        </div>
+        <button class="btn btn-primary btn-block" type="submit"><span class="btn-label">Preparar mi mensaje</span><span class="spinner" aria-hidden="true"></span></button>
+        <div class="form-done" id="form-done" hidden tabindex="-1">
+          <p class="done-title">Tu mensaje está listo</p>
+          <p class="done-msg" id="done-msg"></p>
+          <a class="btn btn-wa btn-block" id="done-wa" href="#" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg>Enviar por WhatsApp
+          </a>
+        </div>
+      </form>
     </div>
   </section>
 </main>
 
-<footer>
-  <div class="wrap">
-    <div><b>Consultorio Dental Ejemplo</b><br>Ciudad Obregón, Sonora</div>
-    <div>WhatsApp: 644 159 1093</div>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div class="footer-brand">
+      <a class="logo logo-light" href="#inicio" aria-label="Clínica Dental Ejemplo, inicio">
+        <span class="logo-mark" aria-hidden="true">E</span>
+        <span class="logo-text"><b>Ejemplo</b><small>Clínica dental</small></span>
+      </a>
+      <p>Odontología general y de especialidad en el centro de Ciudad Obregón.</p>
+      <div class="social">
+        <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-ig"/></svg></a>
+        <a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-fb"/></svg></a>
+        <a data-wa="Hola, tengo una pregunta sobre la clínica." href="#contacto" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg></a>
+      </div>
+    </div>
+    <nav aria-label="Pie de página">
+      <h3>Clínica</h3>
+      <ul>
+        <li><a href="#nosotros">Nosotros</a></li>
+        <li><a href="#especialistas">Especialistas</a></li>
+        <li><a href="#instalaciones">Instalaciones</a></li>
+        <li><a href="#preguntas">Preguntas frecuentes</a></li>
+      </ul>
+    </nav>
+    <div>
+      <h3>Tratamientos</h3>
+      <ul>
+        <li><a href="#tratamientos">Diseño de sonrisa</a></li>
+        <li><a href="#tratamientos">Ortodoncia</a></li>
+        <li><a href="#tratamientos">Implantes dentales</a></li>
+        <li><a href="#tratamientos">Blanqueamiento</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Contacto</h3>
+      <ul>
+        <li>Centro, Ciudad Obregón</li>
+        <li><a data-wa="Hola, tengo una pregunta sobre la clínica." href="#contacto" target="_blank" rel="noopener">WhatsApp 644 159 1093</a></li>
+        <li>Lun a vie 9:00 a 19:00</li>
+        <li>Sáb 9:00 a 14:00</li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-base">
+    <p>© 2026 Clínica Dental Ejemplo · <button class="linklike" type="button" data-open="privacidad">Aviso de privacidad</button></p>
+    <p>Página de muestra hecha por Aparece · Fotos: Unsplash (Harold Angus, Jessica Blesly, Teravis, Katasha, Caroline LM, Jonathan Borba, Kari Bjorn, Jess Ortiz, Nate Johnston, Diana Polekhina, Candid, Quang Tri, Atikah Akhtar, Benyamin Bohlouli, Reoutput)</p>
   </div>
 </footer>
 
-<a class="wa" href="#cita" aria-label="Agendar por WhatsApp">
-  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.6 14.1c-.2.7-1.4 1.3-2 1.3-.5.1-1.2.1-1.9-.1-.4-.1-1-.3-1.7-.6-3-1.3-4.9-4.3-5.1-4.5-.1-.2-1.2-1.6-1.2-3s.8-2.2 1-2.5c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 1c.3.1.5.2.5.3.1.1.1.6-.1 1.3z"/></svg>
+<a class="wa-float" data-wa="Hola, tengo una pregunta sobre la clínica." href="#contacto" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg>
 </a>
 
-<script>
-{
-  const svcs=[
-    ["Limpieza dental","Retiro de sarro y pulido. Incluye revisión.","$450"],
-    ["Resina estética","Arreglo de caries del color de tu diente.","$600"],
-    ["Blanqueamiento","Sesión en consultorio con revisión previa.","$2,500"],
-    ["Ortodoncia","Brackets con plan de pagos mensual.","$1,200 al mes"],
-    ["Extracción simple","Con anestesia local y receta.","$700"],
-    ["Revisión y diagnóstico","Te decimos qué necesitas y cuánto cuesta.","$300"]
-  ];
-  const hrs=[["Lunes a viernes","9:00 a 19:00"],["Sábado","9:00 a 14:00"],["Domingo","Cerrado"]];
-  const faq=[
-    ["¿Necesito cita?","Sí. Escríbenos por WhatsApp y te damos el horario más cercano."],
-    ["¿Aceptan tarjeta?","Sí, tarjeta de débito, crédito y efectivo."],
-    ["¿Atienden niños?","Sí, desde los 3 años."],
-    ["¿Dan meses sin intereses?","En ortodoncia y tratamientos mayores, según la tarjeta."]
-  ];
-  // WhatsApp del botón de arriba (52 + 10 dígitos). En la muestra: el personal de Max, para que los doctores que lo prueben le escriban a él.
-  const WA="526441591093";
-  const docs=[
-    {n:"Dra. Nombre Apellido",r:"Cirujana dentista",c:"Cédula profesional 0000000",tone:"#f4b63a",
-     d:["Licenciatura en Cirujano Dentista","12 años de experiencia","Limpiezas, resinas, blanqueamiento y niños"]},
-    {n:"Dr. Nombre Apellido",r:"Ortodoncista",c:"Cédula de especialidad 0000000",tone:"#5fd0c6",
-     d:["Especialidad en Ortodoncia","Brackets metálicos, estéticos y alineadores","Plan de pagos mensual"]}
-  ];
-  const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-  document.getElementById('svcs').innerHTML=svcs.map(([t,d,p])=>`<div class="svc"><h3>${esc(t)}</h3><p>${esc(d)}</p><div class="p">Desde ${esc(p)}</div></div>`).join('');
-  document.getElementById('hrs').innerHTML=hrs.map(([a,b])=>`<tr><td>${esc(a)}</td><td>${esc(b)}</td></tr>`).join('');
-  document.getElementById('faq').innerHTML=faq.map(([q,a])=>`<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('');
-  const face=t=>`<svg viewBox="0 0 96 96" aria-hidden="true"><rect width="96" height="96" fill="${t}"/><circle cx="48" cy="38" r="18" fill="#fff"/><path d="M14 96c2-22 16-32 34-32s32 10 34 32z" fill="#fff"/><path d="M38 66l10 10 10-10" fill="none" stroke="${t}" stroke-width="4"/></svg>`;
-  document.getElementById('docs').innerHTML=docs.map(x=>`<article class="doc">${face(x.tone)}<div><h3>${esc(x.n)}</h3><div class="role">${esc(x.r)}</div><ul>${x.d.map(i=>`<li>${esc(i)}</li>`).join('')}</ul><span class="ced">${esc(x.c)}</span></div></article>`).join('');
-  document.getElementById('waTop').href=`https://wa.me/${WA}?text=${encodeURIComponent('Hola, tengo una pregunta sobre el consultorio.')}`;
-  document.getElementById('s').innerHTML=svcs.map(([t])=>`<option>${esc(t)}</option>`).join('');
-  const f=document.getElementById('f'),o=document.getElementById('o');
-  f.addEventListener('submit',e=>{
-    e.preventDefault();
-    const n=document.getElementById('n').value.trim();
-    if(!n){o.textContent='Escribe tu nombre para preparar el mensaje.';o.classList.add('on');return}
-    const d=document.getElementById('d').value;
-    let dia='cuando haya espacio';
-    if(d){const [y,m,dd]=d.split('-').map(Number);dia=new Date(y,m-1,dd).toLocaleDateString('es-MX',{weekday:'long',day:'numeric',month:'long'})}
-    const c=document.getElementById('c').value.trim();
-    const msg=`Hola, soy ${n}. Quiero una cita para ${document.getElementById('s').value}, el ${dia}, por la ${document.getElementById('h').value.toLowerCase()}.`+(c?` ${c}`:'');
-    o.textContent='Mensaje listo para WhatsApp:\n\n'+msg;
-    o.classList.add('on');
-  });
-}
-</script>
+<!-- Ventana de tratamiento -->
+<dialog class="modal" id="tr-modal" aria-labelledby="m-title">
+  <form method="dialog" class="modal-close-form"><button class="modal-close" aria-label="Cerrar">×</button></form>
+  <div class="modal-grid">
+    <figure class="modal-photo"><img id="m-img" alt=""></figure>
+    <div class="modal-body">
+      <p class="kicker" id="m-kicker">Tratamiento</p>
+      <h2 id="m-title"></h2>
+      <p id="m-text"></p>
+      <dl class="modal-facts" id="m-facts"></dl>
+      <a class="btn btn-primary" id="m-cta" href="#contacto">Agendar este tratamiento</a>
+    </div>
+  </div>
+</dialog>
+
+<!-- Galería ampliada -->
+<dialog class="lightbox" id="lightbox" aria-label="Galería de instalaciones">
+  <img id="lb-img" alt="">
+  <button class="lb-btn lb-prev" type="button" aria-label="Foto anterior">‹</button>
+  <button class="lb-btn lb-next" type="button" aria-label="Foto siguiente">›</button>
+  <form method="dialog"><button class="lb-close" aria-label="Cerrar galería">×</button></form>
+  <p class="lb-count" id="lb-count"></p>
+</dialog>
+
+<!-- Aviso de privacidad -->
+<dialog class="modal modal-text" id="privacidad" aria-labelledby="p-title">
+  <form method="dialog" class="modal-close-form"><button class="modal-close" aria-label="Cerrar">×</button></form>
+  <div class="modal-body">
+    <h2 id="p-title">Aviso de privacidad</h2>
+    <p>Los datos que escribes en el formulario (nombre, teléfono y comentario) solo se usan para preparar tu mensaje de WhatsApp. Este sitio no los guarda ni los envía a ningún otro lugar.</p>
+    <p>En el sitio real aquí va el aviso de privacidad completo de la clínica, con su responsable y sus datos de contacto.</p>
+  </div>
+</dialog>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.6 14.1c-.2.7-1.4 1.3-2 1.3-.5.1-1.2.1-1.9-.1-.4-.1-1-.3-1.7-.6-3-1.3-4.9-4.3-5.1-4.5-.1-.2-1.2-1.6-1.2-3s.8-2.2 1-2.5c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 1c.3.1.5.2.5.3.1.1.1.6-.1 1.3z"/></symbol>
+  <symbol id="i-ig" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r=".6" fill="currentColor"/></g></symbol>
+  <symbol id="i-fb" viewBox="0 0 24 24"><path fill="currentColor" d="M13.5 21v-7.5h2.5l.4-3h-2.9V8.6c0-.9.3-1.5 1.5-1.5h1.5V4.4c-.3 0-1.2-.1-2.2-.1-2.2 0-3.7 1.3-3.7 3.8v2.4H8.1v3h2.5V21z"/></symbol>
+  <symbol id="i-people" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="11" r="4.5"/><path d="M4 26c.6-5 3.8-8 8-8s7.4 3 8 8"/><circle cx="22.5" cy="12.5" r="3.5"/><path d="M21 18.6c4 .3 6.4 3 7 7.4"/></g></symbol>
+  <symbol id="i-chat" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="1.4"><path d="M5 7h22v14H14l-6 5v-5H5z"/><path d="M10 12h12M10 16h8"/></g></symbol>
+  <symbol id="i-scan" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="1.4"><path d="M5 10V5h5M22 5h5v5M27 22v5h-5M10 27H5v-5"/><path d="M11 13c1.5-2 3-2 5-1s3.5 1 5-1c1 3 0 6-1 9-.5 1.5-1.3 2-2 0l-1-3h-2l-1 3c-.7 2-1.5 1.5-2 0-1-3-2-6-1-7z"/></g></symbol>
+  <symbol id="i-shield" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="1.4"><path d="M16 4l10 4v7c0 6.5-4.3 11-10 13-5.7-2-10-6.5-10-13V8z"/><path d="M11.5 16l3.2 3.2 6-6.4"/></g></symbol>
+  <symbol id="i-card" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="1.4"><rect x="4" y="8" width="24" height="16" rx="1.5"/><path d="M4 13h24M8 19h6"/></g></symbol>
+</svg>
+
+<script src="app.js" defer></script>
 </body>
 </html>
